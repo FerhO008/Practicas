@@ -1,0 +1,36 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    // Declaración de variables
+    double precio;
+    double cantidad;
+    double total;
+    double descuento;
+    double totalPagar;
+
+    // Entrada de datos
+    cout << "Ingrese el precio del producto: ";
+    cin >> precio;
+
+    cout << "Ingrese la cantidad comprada: ";
+    cin >> cantidad;
+
+    // Proceso
+    total = precio * cantidad;
+    descuento = total * 0.10;
+    totalPagar = total - descuento;
+
+    // Salida
+    cout << "Total de la compra: Bs "
+         << total << endl;
+
+    cout << "Descuento del 10%: Bs "
+         << descuento << endl;
+
+    cout << "Total a pagar: Bs "
+         << totalPagar << endl;
+
+    return 0;
+}
