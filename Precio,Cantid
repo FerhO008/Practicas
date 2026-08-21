@@ -1,0 +1,11 @@
+Algoritmo TotalDEUnaCompra
+	Definir Precio Como Real
+	Definir Cantidad Como Real
+	// Calculo
+	Escribir 'Ingrese El Precio'
+	Leer Precio
+	Escribir 'Ingrese la Cantidad'
+	Leer Cantidad
+	Total=Precio*Costo 
+	Escribir 'El Total:  ', Total
+	FinAlgoritmo
