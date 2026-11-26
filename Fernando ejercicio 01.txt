@@ -1,0 +1,47 @@
+algoritmo: prepararunatazadete
+
+Inicio
+
+Hervir agua en una caldera o hervidor eléctrico.
+
+Colocar una bolsita de té dentro de una taza.
+
+Una vez hirviendo, verter el agua caliente en la taza.
+
+Dejar reposar la bolsita en el agua caliente durante 3 a 5 minutos.
+
+Retirar y desechar la bolsita de té.
+
+Agregar azúcar o endulzante al gusto (opcional).
+
+Remover con una cuchara hasta disolver completamente.
+
+Fin
+
+
+
+algoritmo: retirar dinero de un cajero 
+
+Inicio
+
+Acercar o insertar la tarjeta de débito/crédito en la ranura del cajero.
+
+Seleccionar el idioma deseado en la pantalla.
+
+Ingresar la clave PIN de seguridad usando el teclado numérico.
+
+Seleccionar la opción "Retiro de dinero".
+
+Elegir el tipo de cuenta (Cuenta de Ahorros o Cuenta Corriente).
+
+Introducir o seleccionar el monto exacto a retirar.
+
+Esperar la autorización del banco.
+
+Recoger el dinero entregado por el dispensador.
+
+Elegir si se desea o no imprimir el recibo/comprobante.
+
+Retirar la tarjeta de débito/crédito.
+
+Fin
